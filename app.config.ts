@@ -106,9 +106,14 @@ const config: ExpoConfig = {
   },
   plugins: [
     "expo-asset",
+    "expo-font",
+    "expo-image",
     "expo-router",
     "expo-document-picker",
+    "expo-secure-store",
     "expo-sharing",
+    "expo-status-bar",
+    "expo-web-browser",
     [
       "rn-mlkit-ocr",
       {
